@@ -5,7 +5,7 @@
 - ⚡ **Anmol Ratan**, from Bihar, India
 - 🧑‍💻 I turn ideas into code with **Python, JavaScript, Pine Script and Indie**
 - 🤖 Building AI agent bots and automation tools
-- 📈 5 years of market experience: Gold & Bitcoin price action, moving towards Quant Analysis with Python
+- 📈 5 years of market experience: Indian And Global Market price action, moving towards Quant Analysis with Python
 - 🛡️ 3 years of experience in Bug Bounty and Web Security
 - 🧑‍🏫 Providing education in Computer Science and IT
 - 🎓 MCA, T.M. Bhagalpur University (2022–2024)
