@@ -1,44 +1,51 @@
-<div align="center">
+### 👋 Hi, I am [@AnmolKing03](https://github.com/AnmolKing03)
 
-<img src="./banner.svg" alt="Anmol Ratan - Full-Stack Developer" width="100%"/>
+## Full-Stack Developer | Market Analyst | AI & Automation
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Python+Developer;Building+Telegram+Bots+%26+Automation;MCA+Graduate+%7C+CS+%2F+IT+Tutor" alt="Typing intro"/>
+- ⚡ **Anmol Ratan**, from Bihar, India
+- 🧑‍💻 I turn ideas into code with **Python, JavaScript, Pine Script and Indie**
+- 🤖 Building AI agent bots and automation tools
+- 📈 Market Analyst: Gold & Bitcoin price action, moving towards Quant Analysis with Python
+- 🛡️ Learning Bug Bounty and web security
+- 🧑‍🏫 Providing education in Computer Science and IT
+- 🎓 MCA, T.M. Bhagalpur University (2022–2024)
+- 🌱 Always building, always learning
 
-[![X](https://img.shields.io/badge/X-@AnmolKing3-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnmolKing3)
+---
 
-</div>
+<img align="right" src="./terminal.svg" width="320" alt="Animated terminal showing my skills"/>
 
-## 👨‍💻 About Me
+### Connect with me:
 
-- 🎓 **MCA**, T.M. Bhagalpur University (2022–2024) · B.Sc. IT, Marwari College
-- 🧑‍🏫 Teaching Computer Science / IT as a home tutor since 2020
-- 🤖 Building Python bots for market alerts and automation
-- 📍 Bihar, India
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnmolKing03)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ratannmol@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnmolKing3)
 
-## 🛠️ Tech Stack
+### Languages and Tools:
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=python,js,java,html,css,flask,sqlite,git,github,vscode&perline=5" alt="Python, JavaScript, Java, HTML, CSS, Flask, SQLite, Git, GitHub, VS Code"/>
 
-<img src="https://skillicons.dev/icons?i=python,js,java,html,css,flask,sqlite,git,github,vscode" alt="Python, JavaScript, Java, HTML, CSS, Flask, SQLite, Git, GitHub, VS Code"/>
+<br clear="right"/>
 
-</div>
+**Trading & other tools:**
 
-## 🚀 Featured Projects
+![Pine Script](https://img.shields.io/badge/Pine_Script-131722?style=for-the-badge) ![Indie](https://img.shields.io/badge/Indie-D4AF37?style=for-the-badge) ![MQL5](https://img.shields.io/badge/MQL5-1B5E9E?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge)
 
-| Project | What it is | Tech |
-|---|---|---|
-| [Market Sniper AI](https://github.com/AnmolKing03/market-sniper-ai) | Market analysis project | Python |
-| [Currency Exchanger](https://github.com/AnmolKing03/CurrencyExchanger) | Currency conversion web app | HTML |
-| [Tic-Tac-Toe](https://github.com/AnmolKing03/tik-tac-toe) | Classic two-player game | JavaScript |
-| [Snake Game](https://github.com/AnmolKing03/Snake-Game) | Classic arcade game | Java |
+---
 
-## 🌱 Currently Working On
+### 🛠️ What I Work On
 
-- Python automation and Telegram bots
-- Web apps with Flask and SQLite
+- Trading indicators and strategies in Pine Script and Indie
+- MT5 Expert Advisor in MQL5
+- Flask + SQLite web apps: billing and inventory
+- BTC, Gold and Nifty trackers: Excel and web app (PWA)
+- AI agent bots for market alerts
 
-<div align="center">
+---
 
-**⭐ Thanks for visiting! Feel free to explore my repositories.**
+### 🚀 Featured Projects
 
-</div>
+- [Market Sniper AI](https://github.com/AnmolKing03/market-sniper-ai): Python
+- [Currency Exchanger](https://github.com/AnmolKing03/CurrencyExchanger): HTML
+- [Tic-Tac-Toe](https://github.com/AnmolKing03/tik-tac-toe): JavaScript
+- [Snake Game](https://github.com/AnmolKing03/Snake-Game): Java
