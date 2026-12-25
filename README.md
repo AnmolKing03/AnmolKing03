@@ -1,12 +1,12 @@
 ### 👋 Hi, I am [@AnmolKing03](https://github.com/AnmolKing03)
 
-## Full-Stack Developer | Market Analyst | AI & Automation
+## Full-Stack Developer | Bug Bounty & Web Security | Market Analyst
 
 - ⚡ **Anmol Ratan**, from Bihar, India
 - 🧑‍💻 I turn ideas into code with **Python, JavaScript, Pine Script and Indie**
 - 🤖 Building AI agent bots and automation tools
 - 📈 Market Analyst: Gold & Bitcoin price action, moving towards Quant Analysis with Python
-- 🛡️ Learning Bug Bounty and web security
+- 🛡️ 3 years of experience in Bug Bounty and Web Security
 - 🧑‍🏫 Providing education in Computer Science and IT
 - 🎓 MCA, T.M. Bhagalpur University (2022–2024)
 - 🌱 Always building, always learning
